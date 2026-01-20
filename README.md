@@ -1,6 +1,7 @@
 # 🎴 Card Bard
 
 > *Where an active database and marketplace meet*
+<img width="1536" height="1024" alt="ChatGPT Image Oct 28, 2025, 11_43_13 PM" src="https://github.com/user-attachments/assets/ce563c58-1abf-4ae8-9458-394c705974cd" />
 
 **Card Bard** is a desktop trading card price tracker and database hub built with Python. Search for cards across Magic: The Gathering, Yu-Gi-Oh!, and Pokémon TCG, and get real-time pricing data with visual analytics—all wrapped in a retro-inspired terminal aesthetic.
 ---
